@@ -1,0 +1,180 @@
+{"kind":"deck","id":"pr/yeuxg1","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"BLANK","type":"blank","placeholders":[{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"TITLE","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"OBJECT","type":"obj","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"SECTION_HEADER","type":"secHead","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"TWO_OBJECTS","type":"twoObj","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"TWO_OBJECTS_WITH_TEXT","type":"twoTxTwoObj","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"TITLE_ONLY","type":"titleOnly","placeholders":[{"name":"title","type":"title"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"OBJECT_WITH_CAPTION_TEXT","type":"objTx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"PICTURE_WITH_CAPTION_TEXT","type":"picTx","placeholders":[{"name":"title","type":"title"},{"name":"picture","type":"picture"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"VERTICAL_TEXT","type":"vertTx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"VERTICAL_TITLE_AND_VERTICAL_TEXT","type":"vertTitleAndTx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"FleetTrack","textShapes":10}
+{"kind":"shape","id":"sh/zupwb2hw","slide":1,"name":"Google Shape;87;p13","bbox":[60,125,1160,3]}
+{"kind":"textbox","id":"sh/obm58z25","slide":1,"name":"Google Shape;88;p13","text":"FleetTrack","textPreview":"FleetTrack","textChars":10,"textLines":1,"bbox":[70.56,30.77,930.72,54.29]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":1,"name":"Google Shape;89;p13","text":"Vehicle Fleet Monitoring & Logistics Optimization","textPreview":"Vehicle Fleet Monitoring & Logistics Optimization","textChars":49,"textLines":1,"bbox":[700,198,514.5,25]}
+{"kind":"shape","id":"sh/7u54zido","slide":1,"name":"Google Shape;90;p13","bbox":[700,231,490,2]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":1,"name":"Google Shape;92;p13","text":"Section: DSA-2","textPreview":"Section: DSA-2","textChars":14,"textLines":1,"bbox":[700,429.14,505,38.4]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":1,"name":"Google Shape;94;p13","text":"Academic Year: 2025-2026","textPreview":"Academic Year: 2025-2026","textChars":24,"textLines":1,"bbox":[700,470.17,505,38.4]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":1,"name":"Google Shape;95;p13","text":"Presented By: YESWANTH","textPreview":"Presented By: YESWANTH","textChars":22,"textLines":1,"bbox":[700,253,490,38.78]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":1,"name":"Google Shape;96;p13","bbox":[700,290,490,1]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":1,"name":"Google Shape;97;p13","text":"Project Type: Menu Driven Java CLI","textPreview":"Project Type: Menu Driven Java CLI","textChars":34,"textLines":1,"bbox":[700,296,490,38.78]}
+{"kind":"shape","id":"sh/7adsji5s","slide":1,"name":"Google Shape;98;p13","bbox":[700,333,490,1]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":1,"name":"Google Shape;99;p13","text":"Core Focus: Fleet Data + Reports","textPreview":"Core Focus: Fleet Data + Reports","textChars":32,"textLines":1,"bbox":[700,339,490,38.78]}
+{"kind":"shape","id":"sh/b6xkf6dc","slide":1,"name":"Google Shape;100;p13","bbox":[700,376,490,1]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":1,"name":"Google Shape;101;p13","text":"Algorithms: BST, Merge Sort, Dijkstra","textPreview":"Algorithms: BST, Merge Sort, Dijkstra","textChars":37,"textLines":1,"bbox":[700,382,490,38.78]}
+{"kind":"shape","id":"sh/tcj6tova","slide":1,"name":"Google Shape;102;p13","bbox":[700,419,490,1]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":1,"name":"Google Shape;103;p13","text":"Faculty Mentor","textPreview":"Faculty Mentor","textChars":14,"textLines":1,"bbox":[690.5,557.28,514.5,29.08]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":1,"name":"Google Shape;104;p13","text":"Name of Guide","textPreview":"Name of Guide","textChars":13,"textLines":1,"bbox":[690.5,604.24,490,42.24]}
+{"kind":"image","id":"im/bat47y1k","slide":1,"name":"Google Shape;84;p13","bbox":[670,168,550,360.36]}
+{"kind":"image","id":"im/4vmtwra5","slide":1,"name":"Google Shape;85;p13","bbox":[670,553.14,550,88.03]}
+{"kind":"notes","id":"nt/2x4nap4r","slide":1,"text":"Introduce FleetTrack as a Java DSA project for managing vehicles, drivers, trips, and route optimization."}
+{"kind":"slide","id":"sl/pg3ex0nu","slide":2,"title":"Problem Statement & Objective","textShapes":9}
+{"kind":"textbox","id":"sh/bulwval8","slide":2,"name":"Google Shape;109;p14","text":"Problem Statement & Objective","textPreview":"Problem Statement & Objective","textChars":29,"textLines":1,"bbox":[60,50,1218,63]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":2,"name":"Google Shape;110;p14","bbox":[60,125,1160,3]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":2,"name":"Google Shape;111;p14","text":"Problem Statement","textPreview":"Problem Statement","textChars":17,"textLines":1,"bbox":[60,168,577.5,23]}
+{"kind":"textbox","id":"sh/z61032ls","slide":2,"name":"Google Shape;112;p14","text":"Manual fleet operations make vehicle lookup, driver tracking, trip reports, and route planning slow and error-prone.","textPreview":"Manual fleet operations make vehicle lookup, driver tracking, trip reports, and route planning slow and error-prone.","textChars":116,"textLines":1,"bbox":[60,215,550,138.19]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":2,"name":"Google Shape;113;p14","text":"Objectives","textPreview":"Objectives","textChars":10,"textLines":1,"bbox":[670,168,577.5,23]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":2,"name":"Google Shape;114;p14","text":"Target Users","textPreview":"Target Users","textChars":12,"textLines":1,"bbox":[670,377,577.5,23]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":2,"name":"Google Shape;115;p14","text":"Managers, dispatchers, drivers, maintenance team.","textPreview":"Managers, dispatchers, drivers, maintenance team.","textChars":49,"textLines":1,"bbox":[670,420,550,38.4]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":2,"name":"Google Shape;116;p14","text":"Store and retrieve fleet records.","textPreview":"Store and retrieve fleet records.","textChars":33,"textLines":1,"bbox":[705,211,515,38.4]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":2,"name":"Google Shape;117;p14","text":"Sort reports and rankings quickly.","textPreview":"Sort reports and rankings quickly.","textChars":34,"textLines":1,"bbox":[705,258,515,38.4]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":2,"name":"Google Shape;118;p14","text":"Deliver a working Java DSA demo.","textPreview":"Deliver a working Java DSA demo.","textChars":32,"textLines":1,"bbox":[705,305,515,38.4]}
+{"kind":"image","id":"im/xkf6dcbu","slide":2,"name":"Google Shape;119;p14","bbox":[670,426,25,20]}
+{"kind":"image","id":"im/xczed8v6","slide":2,"name":"Google Shape;120;p14","bbox":[670,211,20,21]}
+{"kind":"image","id":"im/8v6psfil","slide":2,"name":"Google Shape;121;p14","bbox":[670,258,20,21]}
+{"kind":"image","id":"im/fa9w3m94","slide":2,"name":"Google Shape;122;p14","bbox":[670,305,20,21]}
+{"kind":"notes","id":"nt/pg3ex0nu","slide":2,"text":"Explain that FleetTrack applies DSA to common logistics tasks: storing, searching, sorting, reporting, and route planning."}
+{"kind":"slide","id":"sl/s72x4nap","slide":3,"title":"Technologies & Concepts Used","textShapes":14}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":3,"name":"Google Shape;130;p15","text":"Technologies & Concepts Used","textPreview":"Technologies & Concepts Used","textChars":28,"textLines":1,"bbox":[60,50,1218,63]}
+{"kind":"shape","id":"sh/fepkzupw","slide":3,"name":"Google Shape;131;p15","bbox":[60,125,1160,3]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":3,"name":"Google Shape;132;p15","text":"Development Stack","textPreview":"Development Stack","textChars":17,"textLines":1,"bbox":[123.1,275,240.45,31]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":3,"name":"Google Shape;133;p15","text":"Core Java Concepts","textPreview":"Core Java Concepts","textChars":18,"textLines":1,"bbox":[522.92,275,234.15,31]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":3,"name":"Google Shape;134;p15","text":"Additional Tools","textPreview":"Additional Tools","textChars":16,"textLines":1,"bbox":[934.3,275,204.75,31]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":3,"name":"Google Shape;136;p15","text":"Language: Java","textPreview":"Language: Java","textChars":14,"textLines":1,"bbox":[125,337,271.67,38.4]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":3,"name":"Google Shape;137;p15","text":"Platform: CLI Menu App","textPreview":"Platform: CLI Menu App","textChars":22,"textLines":1,"bbox":[125,384,271.67,38.4]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":3,"name":"Google Shape;138;p15","text":"IDE: Eclipse","textPreview":"IDE: Eclipse","textChars":12,"textLines":1,"bbox":[125,431,271.67,64]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":3,"name":"Google Shape;140;p15","text":"Person, Vehicle, TripLog classes","textPreview":"Person, Vehicle, TripLog classes","textChars":32,"textLines":1,"bbox":[521.67,326.12,271.67,38.4]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":3,"name":"Google Shape;141;p15","text":"ArrayList and PriorityQueue","textPreview":"ArrayList and PriorityQueue","textChars":27,"textLines":1,"bbox":[521.67,384,271.67,38.4]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":3,"name":"Google Shape;142;p15","text":"CSV based person storage","textPreview":"CSV based person storage","textChars":24,"textLines":1,"bbox":[521.67,431,271.67,38.4]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":3,"name":"Google Shape;143;p15","text":"Input validation and errors","textPreview":"Input validation and errors","textChars":27,"textLines":1,"bbox":[521.67,478,271.67,38.4]}
+{"kind":"textbox","id":"sh/61032lsz","slide":3,"name":"Google Shape;145;p15","text":"BST, Merge Sort, Dijkstra","textPreview":"BST, Merge Sort, Dijkstra","textChars":25,"textLines":1,"bbox":[918.34,337,271.67,38.4]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":3,"name":"Google Shape;146;p15","text":"Display, search, sort reports","textPreview":"Display, search, sort reports","textChars":29,"textLines":1,"bbox":[918.34,384,271.67,38.4]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":3,"name":"Google Shape;147;p15","text":"Java compiler and Eclipse","textPreview":"Java compiler and Eclipse","textChars":25,"textLines":1,"bbox":[918.34,431,271.67,38.4]}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":3,"name":"Google Shape;143;p15","bbox":[474.18,607.45,349.16,77.55]}
+{"kind":"image","id":"im/2lszqtcj","slide":3,"name":"Google Shape;127;p15","bbox":[60,168,366.67,502]}
+{"kind":"image","id":"im/v6psfil0","slide":3,"name":"Google Shape;128;p15","bbox":[456.67,168,366.67,502]}
+{"kind":"image","id":"im/h4byhgn2","slide":3,"name":"Google Shape;129;p15","bbox":[853.34,168,366.67,502]}
+{"kind":"image","id":"im/sji5snel","slide":3,"name":"Google Shape;135;p15","bbox":[220.83,208,45,40]}
+{"kind":"image","id":"im/3ylc7u54","slide":3,"name":"Google Shape;139;p15","bbox":[620,208,40,40]}
+{"kind":"image","id":"im/adsji5sn","slide":3,"name":"Google Shape;144;p15","bbox":[1016.67,208,40,40]}
+{"kind":"image","id":"im/lszqtcj6","slide":3,"name":"Google Shape;148;p15","bbox":[90,337,20,21]}
+{"kind":"image","id":"im/3m94fu18","slide":3,"name":"Google Shape;150;p15","bbox":[90,431,20,21]}
+{"kind":"image","id":"im/a5gbq1or","slide":3,"name":"Google Shape;151;p15","bbox":[486.67,337,20,21]}
+{"kind":"image","id":"im/hoza1gvy","slide":3,"name":"Google Shape;152;p15","bbox":[486.67,384,20,21]}
+{"kind":"image","id":"im/s36hcrmh","slide":3,"name":"Google Shape;153;p15","bbox":[486.67,431,20,21]}
+{"kind":"image","id":"im/4zidonyd","slide":3,"name":"Google Shape;154;p15","bbox":[486.67,478,20,21]}
+{"kind":"image","id":"im/xkf6dcbu","slide":3,"name":"Google Shape;155;p15","bbox":[883.34,337,20,21]}
+{"kind":"image","id":"im/mtwra5gb","slide":3,"name":"Google Shape;156;p15","bbox":[883.34,384,20,21]}
+{"kind":"image","id":"im/fepkzupw","slide":3,"name":"Google Shape;157;p15","bbox":[883.34,431,20,21]}
+{"kind":"notes","id":"nt/s72x4nap","slide":3,"text":"Mention that the project uses Java basics, collections, file handling, and DSA modules in one working console application."}
+{"kind":"slide","id":"sl/val87ed8","slide":4,"title":"System Architecture / Data Flow Diagram","textShapes":12}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":4,"name":"Google Shape;163;p16","text":"System Architecture / Data Flow Diagram","textPreview":"System Architecture / Data Flow Diagram","textChars":39,"textLines":1,"bbox":[60,50,1218,58.16]}
+{"kind":"shape","id":"sh/v6psfil0","slide":4,"name":"Google Shape;164;p16","bbox":[60,125,1160,3]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":4,"name":"Google Shape;165;p16","text":"FleetTrack Data Flow","textPreview":"FleetTrack Data Flow","textChars":20,"textLines":1,"bbox":[60,177,588,23]}
+{"kind":"textbox","id":"sh/val87ed8","slide":4,"name":"Google Shape;168;p16","text":"User Input","textPreview":"User Input","textChars":10,"textLines":1,"bbox":[95,220,525,38.4]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":4,"name":"Google Shape;169;p16","text":"Menu Controller","textPreview":"Menu Controller","textChars":15,"textLines":1,"bbox":[95,267,525,38.4]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":4,"name":"Google Shape;170;p16","text":"DSA Logic","textPreview":"DSA Logic","textChars":9,"textLines":1,"bbox":[95,314,525,38.4]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":4,"name":"Google Shape;171;p16","text":"CSV Storage","textPreview":"CSV Storage","textChars":11,"textLines":1,"bbox":[95,361,525,38.78]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":4,"name":"Google Shape;172;p16","text":"Reports","textPreview":"Reports","textChars":7,"textLines":1,"bbox":[95,408,525,38.4]}
+{"kind":"textbox","id":"sh/5sneloj2","slide":4,"text":"Menu Controller","textPreview":"Menu Controller","textChars":15,"textLines":1,"bbox":[700,205,420,62]}
+{"kind":"textbox","id":"sh/d0z61032","slide":4,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[875,272,70,34]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":4,"text":"BST + Merge Sort + Dijkstra","textPreview":"BST + Merge Sort + Dijkstra","textChars":27,"textLines":1,"bbox":[700,315,420,62]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":4,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[875,382,70,34]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":4,"text":"CSV Storage + Reports","textPreview":"CSV Storage + Reports","textChars":21,"textLines":1,"bbox":[700,425,420,62]}
+{"kind":"image","id":"im/xczed8v6","slide":4,"name":"Google Shape;176;p16","bbox":[60,220,20,21]}
+{"kind":"image","id":"im/8v6psfil","slide":4,"name":"Google Shape;177;p16","bbox":[60,267,20,21]}
+{"kind":"image","id":"im/fa9w3m94","slide":4,"name":"Google Shape;178;p16","bbox":[60,314,20,21]}
+{"kind":"image","id":"im/qpg3ex0n","slide":4,"name":"Google Shape;179;p16","bbox":[60,361,20,21]}
+{"kind":"image","id":"im/1gvy90je","slide":4,"name":"Google Shape;180;p16","bbox":[60,408,20,21]}
+{"kind":"notes","id":"nt/val87ed8","slide":4,"text":"Explain the flow from user input to menu controller, DSA logic, storage, and reports."}
+{"kind":"slide","id":"sl/mlkjm1cf","slide":5,"title":"Class Design","textShapes":11}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":5,"name":"Google Shape;190;p17","text":"Class Design","textPreview":"Class Design","textChars":12,"textLines":1,"bbox":[60,50,1218,63]}
+{"kind":"shape","id":"sh/hk3q5o7q","slide":5,"name":"Google Shape;191;p17","bbox":[60,125,1160,3]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":5,"name":"Google Shape;193;p17","text":"Major Classes","textPreview":"Major Classes","textChars":13,"textLines":1,"bbox":[135,203,169.05,31]}
+{"kind":"textbox","id":"sh/obm58z25","slide":5,"name":"Google Shape;194;p17","text":"Person: staff/driver profile and score","textPreview":"Person: staff/driver profile and score","textChars":38,"textLines":1,"bbox":[125,270,455,38.4]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":5,"name":"Google Shape;195;p17","text":"Vehicle: ID, driver, fuel, status, trips","textPreview":"Vehicle: ID, driver, fuel, status, trips","textChars":40,"textLines":1,"bbox":[125,317,455,38.4]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":5,"name":"Google Shape;196;p17","text":"TripLog: trip ID, distance, duration","textPreview":"TripLog: trip ID, distance, duration","textChars":36,"textLines":1,"bbox":[125,364,455,38.4]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":5,"name":"Google Shape;197;p17","text":"VehicleBST: sorted vehicle indexing","textPreview":"VehicleBST: sorted vehicle indexing","textChars":35,"textLines":1,"bbox":[125,411,455,38.4]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":5,"name":"Google Shape;199;p17","text":"Interfaces & Patterns","textPreview":"Interfaces & Patterns","textChars":21,"textLines":1,"bbox":[742,203,261.45,31]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":5,"name":"Google Shape;200;p17","text":"Merge Sort helpers: people and trips","textPreview":"Merge Sort helpers: people and trips","textChars":36,"textLines":1,"bbox":[735,270,455,38.4]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":5,"name":"Google Shape;201;p17","text":"Dijkstra helper: shortest route logic","textPreview":"Dijkstra helper: shortest route logic","textChars":37,"textLines":1,"bbox":[735,317,455,38.4]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":5,"name":"Google Shape;202;p17","text":"App: single menu controller and entry point","textPreview":"App: single menu controller and entry point","textChars":43,"textLines":1,"bbox":[735,380,455,38.4]}
+{"kind":"textbox","id":"sh/3ex0nuxc","slide":5,"name":"Google Shape;203;p17","text":"Connects input, storage, algorithms, and output","textPreview":"Connects input, storage, algorithms, and output","textChars":47,"textLines":1,"bbox":[735,427,455,38.4]}
+{"kind":"image","id":"im/9s36hcrm","slide":5,"name":"Google Shape;188;p17","bbox":[49.24,164.8,550,336]}
+{"kind":"image","id":"im/g7adsji5","slide":5,"name":"Google Shape;189;p17","bbox":[670,168,550,352]}
+{"kind":"image","id":"im/rmhk3q5o","slide":5,"name":"Google Shape;192;p17","bbox":[90,204.5,35,28]}
+{"kind":"image","id":"im/y1kre1w7","slide":5,"name":"Google Shape;198;p17","bbox":[700,204.5,32,28]}
+{"kind":"image","id":"im/5o7qpg3e","slide":5,"name":"Google Shape;204;p17","bbox":[90,270,20,21]}
+{"kind":"image","id":"im/g3ex0nux","slide":5,"name":"Google Shape;205;p17","bbox":[90,317,20,21]}
+{"kind":"image","id":"im/adsji5sn","slide":5,"name":"Google Shape;206;p17","bbox":[90,364,20,21]}
+{"kind":"image","id":"im/3ylc7u54","slide":5,"name":"Google Shape;207;p17","bbox":[90,411,20,21]}
+{"kind":"image","id":"im/sji5snel","slide":5,"name":"Google Shape;208;p17","bbox":[700,270,20,21]}
+{"kind":"image","id":"im/h4byhgn2","slide":5,"name":"Google Shape;209;p17","bbox":[700,317,20,21]}
+{"kind":"image","id":"im/a5gbq1or","slide":5,"name":"Google Shape;210;p17","bbox":[700,380,20,21]}
+{"kind":"image","id":"im/3m94fu18","slide":5,"name":"Google Shape;211;p17","bbox":[700,427,20,21]}
+{"kind":"notes","id":"nt/mlkjm1cf","slide":5,"text":"Describe the classes briefly and connect each one to the demo features."}
+{"kind":"slide","id":"sl/58z25kb6","slide":6,"title":"Menu Interaction Flow","textShapes":7}
+{"kind":"textbox","id":"sh/sneloj2t","slide":6,"name":"Google Shape;220;p18","text":"Menu Interaction Flow","textPreview":"Menu Interaction Flow","textChars":21,"textLines":1,"bbox":[60,50,1218,58.16]}
+{"kind":"shape","id":"sh/l87ed8ba","slide":6,"name":"Google Shape;221;p18","bbox":[60,125,1160,3]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":6,"name":"Google Shape;222;p18","text":"The menu works as a repeated interaction cycle: choose an action, provide or view data, run the algorithm, and return to the menu.","textPreview":"The menu works as a repeated interaction cycle: choose an action, provide or view data, run the algorithm, and return to the menu.","textChars":130,"textLines":1,"bbox":[113.25,313.42,1111.5,38.78]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":6,"name":"Google Shape;228;p18","text":"Start","textPreview":"Start","textChars":5,"textLines":1,"bbox":[184.5,243.83,117,34.56]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":6,"name":"Google Shape;229;p18","text":"Choose Action","textPreview":"Choose Action","textChars":13,"textLines":1,"bbox":[402.5,243.83,114,34.56]}
+{"kind":"textbox","id":"sh/bulwval8","slide":6,"name":"Google Shape;230;p18","text":"Input / View","textPreview":"Input / View","textChars":12,"textLines":1,"bbox":[617.5,243.83,91,34.56]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":6,"name":"Google Shape;231;p18","text":"Run DSA","textPreview":"Run DSA","textChars":7,"textLines":1,"bbox":[809.5,243.83,80,34.56]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":6,"name":"Google Shape;232;p18","text":"Report / Save","textPreview":"Report / Save","textChars":13,"textLines":1,"bbox":[990.5,243.83,128.86,34.9]}
+{"kind":"image","id":"im/lc7u54zi","slide":6,"name":"Google Shape;216;p18","bbox":[419.5,145.83,80,80]}
+{"kind":"image","id":"im/ed8bat47","slide":6,"name":"Google Shape;217;p18","bbox":[623,145.83,80,80]}
+{"kind":"image","id":"im/7u54zido","slide":6,"name":"Google Shape;218;p18","bbox":[809.5,145.83,80,80]}
+{"kind":"image","id":"im/wfyxobm5","slide":6,"name":"Google Shape;219;p18","bbox":[1003,145.83,80,80]}
+{"kind":"image","id":"im/l0rqd4vm","slide":6,"name":"Google Shape;223;p18","bbox":[341.5,206.22,21,24]}
+{"kind":"image","id":"im/e1w7mp0b","slide":6,"name":"Google Shape;224;p18","bbox":[556.5,206.22,21,24]}
+{"kind":"image","id":"im/7mp0bi9s","slide":6,"name":"Google Shape;225;p18","bbox":[748.5,206.22,21,24]}
+{"kind":"image","id":"im/nqxs72x4","slide":6,"name":"Google Shape;226;p18","bbox":[935.75,208.71,21,24]}
+{"kind":"image","id":"im/u54zidon","slide":6,"name":"Google Shape;233;p18","bbox":[246.38,183.84,23,30]}
+{"kind":"image","id":"im/5sneloj2","slide":6,"name":"Google Shape;234;p18","bbox":[444.5,170.83,30,30]}
+{"kind":"image","id":"im/cbulwval","slide":6,"name":"Google Shape;235;p18","bbox":[646,170.83,34,30]}
+{"kind":"image","id":"im/neloj2t8","slide":6,"name":"Google Shape;236;p18","bbox":[830.5,170.83,38,30]}
+{"kind":"image","id":"im/ytsvu9kn","slide":6,"name":"Google Shape;237;p18","bbox":[1026,170.83,34,30]}
+{"kind":"image","id":"im/5kb6xkf6","slide":6,"name":"Google Shape;227;p18","bbox":[199.75,156.65,98.5,84.39]}
+{"kind":"notes","id":"nt/58z25kb6","slide":6,"text":"Do not read menu numbers. Explain the cycle visually and then demonstrate the main operations from the program."}
+{"kind":"slide","id":"sl/0z61032l","slide":7,"title":"Implementation Status & Review Readiness","textShapes":1}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":7,"name":"Google Shape;242;p19","text":"Implementation Status & Review Readiness","textPreview":"Implementation Status & Review Readiness","textChars":40,"textLines":1,"bbox":[60,50,1218,63]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":7,"name":"Google Shape;243;p19","bbox":[60,125,1160,3]}
+{"kind":"shape","id":"sh/kzupwb2h","slide":7,"name":"Google Shape;245;p19","bbox":[60,301.5,580,1]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":7,"name":"Google Shape;246;p19","bbox":[640,301.5,348,1]}
+{"kind":"shape","id":"sh/2t83itgf","slide":7,"name":"Google Shape;247;p19","bbox":[988,301.5,232,1]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":7,"name":"Google Shape;248;p19","bbox":[60,364.5,580,1]}
+{"kind":"shape","id":"sh/gvy90je9","slide":7,"name":"Google Shape;249;p19","bbox":[640,364.5,348,1]}
+{"kind":"shape","id":"sh/upwb2hwf","slide":7,"name":"Google Shape;250;p19","bbox":[988,364.5,232,1]}
+{"kind":"shape","id":"sh/nap4r65w","slide":7,"name":"Google Shape;251;p19","bbox":[60,427.5,580,1]}
+{"kind":"shape","id":"sh/cvixczed","slide":7,"name":"Google Shape;252;p19","bbox":[640,427.5,348,1]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":7,"name":"Google Shape;253;p19","bbox":[988,427.5,232,1]}
+{"kind":"shape","id":"sh/udg7adsj","slide":7,"name":"Google Shape;254;p19","bbox":[60,490.5,580,1]}
+{"kind":"shape","id":"sh/nyd0z610","slide":7,"name":"Google Shape;255;p19","bbox":[640,490.5,348,1]}
+{"kind":"shape","id":"sh/cj6tovah","slide":7,"name":"Google Shape;256;p19","bbox":[988,490.5,232,1]}
+{"kind":"shape","id":"sh/54zidony","slide":7,"name":"Google Shape;257;p19","bbox":[60,553.5,580,1]}
+{"kind":"shape","id":"sh/u9knih4b","slide":7,"name":"Google Shape;258;p19","bbox":[640,553.5,348,1]}
+{"kind":"shape","id":"sh/judg7ads","slide":7,"name":"Google Shape;259;p19","bbox":[988,553.5,232,1]}
+{"kind":"shape","id":"sh/fil0rqd4","slide":7,"name":"Google Shape;260;p19","bbox":[60,616.5,580,1]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":7,"name":"Google Shape;261;p19","bbox":[640,616.5,348,1]}
+{"kind":"shape","id":"sh/xobm58z2","slide":7,"name":"Google Shape;262;p19","bbox":[988,616.5,232,1]}
+{"kind":"table","id":"tb/lkjm1cfa","slide":7,"name":"Google Shape;244;p19","rows":6,"cols":2,"preview":"Task / Milestone | Status","bbox":[60,240,928,378]}
+{"kind":"notes","id":"nt/0z61032l","slide":7,"text":"Show the project is ready: the main features, file storage, and algorithms are complete."}
+{"kind":"slide","id":"sl/fu18jqh0","slide":8,"title":"Thank You!","textShapes":2}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":8,"name":"Google Shape;267;p20","text":"Thank You!","textPreview":"Thank You!","textChars":10,"textLines":1,"bbox":[404.8,238.91,470.4,101]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":8,"name":"Google Shape;268;p20","text":"Questions & Answers","textPreview":"Questions & Answers","textChars":19,"textLines":1,"bbox":[483,391.91,470.4,62.04]}
+{"kind":"image","id":"im/sneloj2t","slide":8,"name":"Google Shape;270;p20","bbox":[577.5,100.91,125,100]}
+{"kind":"notes","id":"nt/fu18jqh0","slide":8,"text":"Close with the message that FleetTrack demonstrates practical DSA for real fleet management."}
